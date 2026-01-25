@@ -11,5 +11,4 @@ router.post("/", createUsers)
 router.get("/", getUsers)
 router.patch("/:id", updatedUsers)
 
-
 module.exports = router;
